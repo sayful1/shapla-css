@@ -20,11 +20,22 @@ $screen-xxl-enabled: true;
       }
     }
 
+    @for $i from 1 through 6 {
+      .shapla-columns.is-mobile > &.is-#{$i}-col {
+        width: math.div(100%, $i);
+      }
+    }
+
     // Mobile
     @include media('mobile') {
       @for $i from 1 through 12 {
         &.is-#{$i}-mobile {
           width: math.percentage(math.div($i, 12));
+        }
+      }
+      @for $i from 1 through 6 {
+        &.is-#{$i}-col-mobile {
+          width: math.div(100%, $i);
         }
       }
     }
@@ -34,6 +45,11 @@ $screen-xxl-enabled: true;
       @for $i from 1 through 12 {
         &.is-#{$i}, &.is-#{$i}-tablet {
           width: math.percentage(math.div($i, 12));
+        }
+        @for $i from 1 through 6 {
+          &.is-#{$i}-col, &.is-#{$i}-col-tablet {
+            width: math.div(100%, $i);
+          }
         }
       }
     }
@@ -45,6 +61,11 @@ $screen-xxl-enabled: true;
           width: math.percentage(math.div($i, 12));
         }
       }
+      @for $i from 1 through 6 {
+        &.is-#{$i}-col-desktop {
+          width: math.div(100%, $i);
+        }
+      }
     }
 
     // Wide Screen
@@ -54,6 +75,11 @@ $screen-xxl-enabled: true;
           width: math.percentage(math.div($i, 12));
         }
       }
+      @for $i from 1 through 6 {
+        &.is-#{$i}-col-widescreen {
+          width: math.div(100%, $i);
+        }
+      }
     }
 
     // Full HD
@@ -61,6 +87,11 @@ $screen-xxl-enabled: true;
       @for $i from 1 through 12 {
         &.is-#{$i}-fullhd {
           width: math.percentage(math.div($i, 12));
+        }
+      }
+      @for $i from 1 through 6 {
+        &.is-#{$i}-col-fullhd {
+          width: math.div(100%, $i);
         }
       }
     }

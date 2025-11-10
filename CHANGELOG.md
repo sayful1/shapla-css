@@ -1,12 +1,16 @@
 # Changelog
 
+### 2.7.0 (Nov 10, 2025)
+
+* Add 1 to 6 column class on the grid system
+
 ### 2.5.0 (Nov 19, 2021)
 
 * Add pagination component
 
 ### 2.4.0 (Nov 8, 2021)
 
-* Add css class to hide modal card footer.
+* Add CSS class to hide the modal card footer.
 
 ### 2.3.0 (October 29, 2021)
 
@@ -20,16 +24,16 @@
 ### 1.2.0 (January 10, 2021)
 
 * Add data-table component style.
-* Fix text underline issue on the button for a tag.
+* Fix the text underline issue on the button for a tag.
 * Update modal style.
 
 ### 1.1.0 (December 02, 2020)
 
-* Add Side Navigation component css.
+* Add Side Navigation component CSS.
 
 ### 1.0.1 (November 26, 2020)
 
-* Add success, warning and error color on button component.
+* Add success, warning, and error colors to the button component.
 
 ### 1.0.0
 
