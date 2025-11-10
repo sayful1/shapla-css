@@ -1,8 +1,9 @@
 # Changelog
 
-### 2.7.0 (Nov 10, 2025)
+### 2.7.1 (Nov 10, 2025)
 
-* Add 1 to 6 column class on the grid system
+* Add an inner div to the dashboard header.
+* Add 1 to 6 column classes on the grid system.
 
 ### 2.5.0 (Nov 19, 2021)
 

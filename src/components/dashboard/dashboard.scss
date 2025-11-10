@@ -31,23 +31,30 @@ $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
     }
 
     &-header {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: nowrap;
-      justify-content: flex-start;
-      box-sizing: border-box;
-      flex-shrink: 0;
-      width: 100%;
-      border: none;
-      min-height: $header-height;
-      z-index: 3;
-      font-size: 20px;
-      align-self: stretch;
-      align-items: center;
-      margin: 0;
-      padding: 0 2rem;
-      background: $surface;
-      color: $text-primary;
+
+      &, &__inner {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        box-sizing: border-box;
+        flex-shrink: 0;
+        width: 100%;
+        border: none;
+        min-height: $header-height;
+        z-index: 3;
+        font-size: 20px;
+        align-self: stretch;
+        align-items: center;
+        margin: 0;
+        padding: 0 2rem;
+        background: $surface;
+        color: $text-primary;
+      }
+
+      &__inner {
+        padding: 0;
+      }
 
       &:not(.theme-default) {
         box-shadow: 0 2px 2px 0 rgba(#000, .14), 0 3px 1px -2px rgba(#000, .2), 0 1px 5px 0 rgba(#000, .12);
