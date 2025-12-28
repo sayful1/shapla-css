@@ -1,5 +1,9 @@
 # Changelog
 
+### 2.7.2 (Dec 28, 2025)
+
+* Fix the dashboard header inner div style issue.
+
 ### 2.7.1 (Nov 10, 2025)
 
 * Add an inner div to the dashboard header.
@@ -11,11 +15,11 @@
 
 ### 2.4.0 (Nov 8, 2021)
 
-* Add CSS class to hide the modal card footer.
+* Add a CSS class to hide the modal card footer.
 
 ### 2.3.0 (October 29, 2021)
 
-* Add loading state on button element
+* Add loading state to the button element
 
 ### 1.2.0 (February 01, 2021)
 
