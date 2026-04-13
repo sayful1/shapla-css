@@ -60,5 +60,12 @@
       overflow: auto;
       padding: $modal-card-body-padding;
     }
+
+    &.is-fullscreen {
+      .shapla-modal-card__header,
+      .shapla-modal-card__footer {
+        border-radius: 0;
+      }
+    }
   }
 }

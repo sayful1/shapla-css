@@ -55,6 +55,12 @@
         width: calc(100vw - (var(--modal-content-margin, #{$modal-content-margin-mobile}) * 2));
       }
 
+      &.is-fullscreen {
+        height: 100vh;
+        max-height: 100vh;
+        width: 100vw;
+      }
+
       @include media('tablet') {
         margin: 0 auto;
         --modal-content-spacing: #{$modal-content-spacing-tablet};

@@ -1,5 +1,9 @@
 # Changelog
 
+### 2.7.3 (Apr 13, 2026)
+
+* Add a fullscreen class to the modal component.
+
 ### 2.7.2 (Dec 28, 2025)
 
 * Fix the dashboard header inner div style issue.

@@ -4,8 +4,11 @@
 @mixin modal-box {
   .shapla-modal-box {
     background-color: $surface;
-    border-radius: 4px;
     padding: $modal-card-body-padding;
     @include shadow-24dp();
+
+    &:not(.is-fullscreen) {
+      border-radius: 4px;
+    }
   }
 }
