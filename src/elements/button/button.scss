@@ -1,5 +1,5 @@
-@import "../../colors";
-@import "../../mixins";
+@use "../../colors";
+@use "../../mixins";
 
 @mixin button {
   @keyframes shaplaButtonSpinAround {
@@ -13,7 +13,7 @@
   .shapla-button {
     --shapla-button-color: #f1f1f1;
     --shapla-button-color-dark: #dddddd;
-    --shapla-button-on-color: #{$text-primary};
+    --shapla-button-on-color: #{colors.$text-primary};
 
     user-select: none;
     appearance: none;
@@ -123,38 +123,38 @@
     }
 
     &.is-primary {
-      --shapla-button-color: #{$primary};
-      --shapla-button-color-dark: #{$primary-variant};
-      --shapla-button-color-alpha: #{$primary-alpha};
-      --shapla-button-on-color: #{$on-primary};
+      --shapla-button-color: #{colors.$primary};
+      --shapla-button-color-dark: #{colors.$primary-variant};
+      --shapla-button-color-alpha: #{colors.$primary-alpha};
+      --shapla-button-on-color: #{colors.$on-primary};
     }
 
     &.is-secondary {
-      --shapla-button-color: #{$secondary};
-      --shapla-button-color-dark: #{$secondary-variant};
-      --shapla-button-color-alpha: #{$secondary-alpha};
-      --shapla-button-on-color: #{$on-secondary};
+      --shapla-button-color: #{colors.$secondary};
+      --shapla-button-color-dark: #{colors.$secondary-variant};
+      --shapla-button-color-alpha: #{colors.$secondary-alpha};
+      --shapla-button-on-color: #{colors.$on-secondary};
     }
 
     &.is-success {
-      --shapla-button-color: #{$success};
-      --shapla-button-color-dark: #{$success-variant};
-      --shapla-button-color-alpha: #{$success-alpha};
-      --shapla-button-on-color: #{$on-success};
+      --shapla-button-color: #{colors.$success};
+      --shapla-button-color-dark: #{colors.$success-variant};
+      --shapla-button-color-alpha: #{colors.$success-alpha};
+      --shapla-button-on-color: #{colors.$on-success};
     }
 
     &.is-warning {
-      --shapla-button-color: #{$warning};
-      --shapla-button-color-dark: #{$warning-variant};
-      --shapla-button-color-alpha: #{$warning-alpha};
-      --shapla-button-on-color: #{$on-warning};
+      --shapla-button-color: #{colors.$warning};
+      --shapla-button-color-dark: #{colors.$warning-variant};
+      --shapla-button-color-alpha: #{colors.$warning-alpha};
+      --shapla-button-on-color: #{colors.$on-warning};
     }
 
     &.is-error {
-      --shapla-button-color: #{$error};
-      --shapla-button-color-dark: #{$error-variant};
-      --shapla-button-color-alpha: #{$error-alpha};
-      --shapla-button-on-color: #{$on-error};
+      --shapla-button-color: #{colors.$error};
+      --shapla-button-color-dark: #{colors.$error-variant};
+      --shapla-button-color-alpha: #{colors.$error-alpha};
+      --shapla-button-on-color: #{colors.$on-error};
     }
 
     // Button Color
@@ -195,14 +195,14 @@
 
     // Button shadow
     &.has-shadow {
-      @include shadow-2dp();
+      @include mixins.shadow-2dp();
 
       &:not(:disabled):hover {
-        @include shadow-4dp();
+        @include mixins.shadow-4dp();
       }
 
       &:not(:disabled):focus {
-        @include shadow-6dp();
+        @include mixins.shadow-6dp();
       }
     }
   }

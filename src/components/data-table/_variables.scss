@@ -1,11 +1,11 @@
 @use "sass:math";
-@import "../../colors";
+@use "../../colors";
 
 $data-table-font-size: 0.875rem !default;
 $data-table-header-sort-icon-size: 16px !default;
 
-$data-table-header-sorted-color: $text-primary !default;
-$data-table-header-sorted-icon-hover-color: $text-secondary !default;
+$data-table-header-sorted-color: colors.$text-primary !default;
+$data-table-header-sorted-icon-hover-color: colors.$text-secondary !default;
 
 $data-table-divider-color: rgba(#000, 0.12) !default;
 $data-table-dividers: 1px solid $data-table-divider-color !default;

@@ -1,4 +1,4 @@
-@import "../colors";
+@use "../colors";
 
 @mixin minireset {
   // Blocks
@@ -58,7 +58,7 @@
   html, body {
     min-width: 100vw;
     min-height: 100vh;
-    background-color: $background;
-    color: $text-primary;
+    background-color: colors.$background;
+    color: colors.$text-primary;
   }
 }

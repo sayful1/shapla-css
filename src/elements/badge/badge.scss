@@ -1,9 +1,9 @@
-@import "../../colors";
+@use "../../colors";
 
-$badge-color: $on-primary !default;
-$badge-color-inverse: $primary !default;
-$badge-background: $primary !default;
-$badge-background-inverse: $on-primary !default;
+$badge-color: colors.$on-primary !default;
+$badge-color-inverse: colors.$primary !default;
+$badge-background: colors.$primary !default;
+$badge-background-inverse: colors.$on-primary !default;
 
 @mixin badge {
   .shapla-badge {

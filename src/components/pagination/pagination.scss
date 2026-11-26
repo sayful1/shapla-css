@@ -1,5 +1,5 @@
-@import "../../colors";
-@import "../../mixins";
+@use "../../colors";
+@use "../../mixins";
 
 $pagination-item-margin: 0.25rem !default;
 $pagination-item-padding-left: 0.5em !default;
@@ -7,20 +7,20 @@ $pagination-item-padding-right: 0.5em !default;
 $pagination-nav-padding-left: 0.75em !default;
 $pagination-nav-padding-right: 0.75em !default;
 
-$pagination-color: $text-primary !default;
-$pagination-hover-color: $text-primary !default;
-$pagination-focus-color: $text-primary !default;
-$pagination-active-color: $text-primary !default;
+$pagination-color: colors.$text-primary !default;
+$pagination-hover-color: colors.$text-primary !default;
+$pagination-focus-color: colors.$text-primary !default;
+$pagination-active-color: colors.$text-primary !default;
 
 $pagination-border-color: rgba(#000, 0.20) !default;
 $pagination-hover-border-color: rgba(#000, 0.40) !default;
-$pagination-focus-border-color: $primary !default;
+$pagination-focus-border-color: colors.$primary !default;
 
-$pagination-disabled-color: $text-tertiary !default;
+$pagination-disabled-color: colors.$text-tertiary !default;
 
-$pagination-current-color: $on-primary !default;
-$pagination-current-background-color: $primary !default;
-$pagination-current-border-color: $primary !default;
+$pagination-current-color: colors.$on-primary !default;
+$pagination-current-background-color: colors.$primary !default;
+$pagination-current-border-color: colors.$primary !default;
 
 $pagination-shadow-inset: inset 0 1px 2px rgba(#000, 0.2) !default;
 
@@ -68,7 +68,7 @@ $pagination-shadow-inset: inset 0 1px 2px rgba(#000, 0.2) !default;
   }
 
   .pagination-previous, .pagination-next, .pagination-link, .pagination-ellipsis {
-    @include control;
+    @include mixins.control;
     user-select: none;
     box-sizing: border-box;
     font-size: 1em;
@@ -119,7 +119,7 @@ $pagination-shadow-inset: inset 0 1px 2px rgba(#000, 0.2) !default;
     }
   }
   .pagination-ellipsis {
-    color: $text-tertiary;
+    color: colors.$text-tertiary;
     pointer-events: none;
   }
   .pagination-list {
@@ -130,7 +130,7 @@ $pagination-shadow-inset: inset 0 1px 2px rgba(#000, 0.2) !default;
     }
   }
 
-  @include media('mobile') {
+  @include mixins.media('mobile') {
     .pagination {
       flex-wrap: wrap
     }
@@ -146,7 +146,7 @@ $pagination-shadow-inset: inset 0 1px 2px rgba(#000, 0.2) !default;
     }
   }
 
-  @include media('tablet') {
+  @include mixins.media('tablet') {
     .pagination-list {
       flex-grow: 1;
       flex-shrink: 1;

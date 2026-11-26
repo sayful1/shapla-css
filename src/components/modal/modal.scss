@@ -1,13 +1,13 @@
 // Modal has dependency over delete-icon, include that style also
-@import "./variables";
-@import "./modal-core";
-@import "./modal-card";
-@import "./modal-box";
-@import "./modal-confirm";
+@use "variables";
+@use "modal-core";
+@use "modal-card";
+@use "modal-box";
+@use "modal-confirm";
 
 @mixin modal {
-  @include modal-core;
-  @include modal-card;
-  @include modal-box;
-  @include modal-confirm;
+  @include modal-core.modal-core;
+  @include modal-card.modal-card;
+  @include modal-box.modal-box;
+  @include modal-confirm.modal-confirm;
 }

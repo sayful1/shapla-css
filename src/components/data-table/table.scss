@@ -1,17 +1,17 @@
-@import "core";
-@import "sortable";
-@import "row-actions";
-@import "toggle-button";
-@import "expand-row";
-@import "responsive";
-@import "pagination";
-@import "status-list";
+@use "core";
+@use "sortable";
+@use "row-actions";
+@use "toggle-button";
+@use "expand-row";
+@use "responsive";
+@use "pagination";
+@use "status-list";
 
 @mixin data-table {
-  @include data-table-core;
-  @include data-table-sortable;
-  @include data-table-row-actions;
-  @include data-table-toggle-button;
-  @include data-table-expand-row;
-  @include data-table-responsive;
+  @include core.data-table-core;
+  @include sortable.data-table-sortable;
+  @include row-actions.data-table-row-actions;
+  @include toggle-button.data-table-toggle-button;
+  @include expand-row.data-table-expand-row;
+  @include responsive.data-table-responsive;
 }

@@ -1,6 +1,6 @@
 @use "sass:math";
 
-@import "../../colors";
+@use "../../colors";
 
 $checkbox-label-font-size: 16px !default;
 $checkbox-label-height: 24px !default;
@@ -11,10 +11,10 @@ $checkbox-top-offset: math.div(($checkbox-label-height - $checkbox-button-size -
 $checkbox-ripple-size: $checkbox-label-height * 1.5;
 $checkbox-shadow-size: math.div($checkbox-button-size, 2) !default;
 
-$checkbox-color: $primary !default;
-$checkbox-off-color: $text-secondary !default;
-$checkbox-disabled-color: $text-tertiary !default;
-$checkbox-focus-color: $primary-alpha !default;
+$checkbox-color: colors.$primary !default;
+$checkbox-off-color: colors.$text-secondary !default;
+$checkbox-disabled-color: colors.$text-tertiary !default;
+$checkbox-focus-color: colors.$primary-alpha !default;
 $checkbox-image-path: '/src/form/checkbox' !default; // absolute path
 
 @mixin checkbox {

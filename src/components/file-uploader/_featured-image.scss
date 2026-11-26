@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin featured-image {
   .shapla-featured-image {
@@ -21,7 +21,7 @@
         position: absolute;
         right: 5px;
         top: 5px;
-        background-color: $error;
+        background-color: colors.$error;
       }
     }
   }

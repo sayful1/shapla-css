@@ -1,9 +1,10 @@
-@import "variables";
+@use "variables";
+@use "../../colors";
 
 @mixin data-table-core {
   .shapla-data-table-container {
-    background-color: $surface;
-    border: $data-table-dividers;
+    background-color: colors.$surface;
+    border: variables.$data-table-dividers;
     -webkit-overflow-scrolling: touch;
     display: inline-flex;
     flex-direction: column;
@@ -23,11 +24,11 @@
     td, th {
       -moz-osx-font-smoothing: grayscale;
       -webkit-font-smoothing: antialiased;
-      font-size: $data-table-font-size;
-      color: $text-primary;
+      font-size: variables.$data-table-font-size;
+      color: colors.$text-primary;
       line-height: 1.25;
-      padding-right: $data-table-column-padding;
-      padding-left: $data-table-column-padding;
+      padding-right: variables.$data-table-column-padding;
+      padding-left: variables.$data-table-column-padding;
       text-decoration: inherit;
       text-transform: inherit;
       box-sizing: border-box;
@@ -54,27 +55,27 @@
     thead {
       th, td {
         font-weight: 500;
-        height: $data-table-header-height;
+        height: variables.$data-table-header-height;
       }
     }
 
     tbody {
       tr {
-        border-top: $data-table-dividers;
+        border-top: variables.$data-table-dividers;
         position: relative;
 
         &.is-selected {
-          background-color: $data-table-selection-color;
+          background-color: variables.$data-table-selection-color;
         }
 
         &:not(.is-selected):hover {
-          background-color: $data-table-hover-color;
+          background-color: variables.$data-table-hover-color;
         }
       }
 
       td, th {
         font-weight: 400;
-        height: $data-table-row-height;
+        height: variables.$data-table-row-height;
 
         &.has-no-item {
           text-align: center;

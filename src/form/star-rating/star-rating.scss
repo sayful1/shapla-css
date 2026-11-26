@@ -1,9 +1,9 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin star-rating {
   .star-rating {
     &__label {
-      color: $text-secondary;
+      color: colors.$text-secondary;
       cursor: pointer;
       display: inline-block;
       font-size: 1.5em;
@@ -17,7 +17,7 @@
       }
 
       &.is-active {
-        color: $primary;
+        color: colors.$primary;
       }
     }
 

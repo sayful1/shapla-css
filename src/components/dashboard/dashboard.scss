@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 $header-height: var(--shapla-dashboard-header-height, 56px);
 $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
@@ -16,7 +16,7 @@ $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
     height: 100vh;
     top: 0;
     left: 0;
-    background: $background;
+    background: colors.$background;
     z-index: 100;
 
     // WordPress hack
@@ -48,8 +48,8 @@ $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
         align-items: center;
         margin: 0;
         padding: 0 2rem;
-        background: $surface;
-        color: $text-primary;
+        background: colors.$surface;
+        color: colors.$text-primary;
       }
 
       &__inner {
@@ -65,13 +65,13 @@ $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
       }
 
       &.theme-primary {
-        background: $primary;
-        color: $on-primary;
+        background: colors.$primary;
+        color: colors.$on-primary;
       }
 
       &.theme-secondary {
-        background: $secondary;
-        color: $on-secondary;
+        background: colors.$secondary;
+        color: colors.$on-secondary;
       }
 
       &__burger {
@@ -129,13 +129,13 @@ $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
     }
 
     &.theme-primary {
-      background: $primary;
-      color: $on-primary;
+      background: colors.$primary;
+      color: colors.$on-primary;
     }
 
     &.theme-secondary {
-      background: $secondary;
-      color: $on-secondary;
+      background: colors.$secondary;
+      color: colors.$on-secondary;
     }
 
     &__avatar {
@@ -182,18 +182,18 @@ $sidenav-width: var(--shapla-dashboard-sidenav-width, 300px);
     &__link {
       display: flex;
       text-decoration: none;
-      color: $text-primary;
+      color: colors.$text-primary;
       padding: .75rem 1rem;
       align-items: center;
 
       &:hover {
         background-color: rgba(#000, 0.04);
-        color: $text-primary;
+        color: colors.$text-primary;
       }
 
       &.is-active {
-        background: $primary;
-        color: $on-primary;
+        background: colors.$primary;
+        color: colors.$on-primary;
       }
     }
   }

@@ -1,6 +1,6 @@
 @use "sass:math";
-@import "../../colors";
-@import "../../dark-theme";
+@use "../../colors";
+@use "../../dark-theme";
 
 /**
  * Most of the CSS has been taken from Material Design Lite with some modification
@@ -328,7 +328,7 @@ $spinner-duration: 360 * math.div($spinner-arc-time, ( strip-units($spinner-arc-
 
       &.has-text {
         padding: 1rem;
-        background: $surface;
+        background: colors.$surface;
         border-radius: 4px;
         box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
       }
@@ -344,19 +344,19 @@ $spinner-duration: 360 * math.div($spinner-arc-time, ( strip-units($spinner-arc-
   // Colors
   .shapla-spinner {
     &__layer-1 {
-      border-color: $primary;
+      border-color: colors.$primary;
     }
 
     &__layer-2 {
-      border-color: $error;
+      border-color: colors.$error;
     }
 
     &__layer-3 {
-      border-color: $warning;
+      border-color: colors.$warning;
     }
 
     &__layer-4 {
-      border-color: $success;
+      border-color: colors.$success;
     }
 
     &--single-color {
@@ -364,7 +364,7 @@ $spinner-duration: 360 * math.div($spinner-arc-time, ( strip-units($spinner-arc-
       .shapla-spinner__layer-2,
       .shapla-spinner__layer-3,
       .shapla-spinner__layer-4 {
-        border-color: $primary;
+        border-color: colors.$primary;
       }
     }
   }

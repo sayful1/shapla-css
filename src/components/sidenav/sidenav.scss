@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin sidenav {
   .shapla-sidenav {
@@ -20,7 +20,7 @@
     }
 
     &__body {
-      background-color: $surface;
+      background-color: colors.$surface;
       border: none;
       overflow: hidden;
       transition: transform 200ms cubic-bezier(.4, 0, .2, 1);

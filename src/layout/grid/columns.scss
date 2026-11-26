@@ -1,9 +1,8 @@
 @use "sass:math";
 
-$screen-xxl-enabled: true;
 
-@import "../../variables";
-@import "../../mixins";
+@use "../../variables";
+@use "../../mixins";
 
 @mixin columns {
   .shapla-column {
@@ -27,7 +26,7 @@ $screen-xxl-enabled: true;
     }
 
     // Mobile
-    @include media('mobile') {
+    @include mixins.media('mobile') {
       @for $i from 1 through 12 {
         &.is-#{$i}-mobile {
           width: math.percentage(math.div($i, 12));
@@ -41,7 +40,7 @@ $screen-xxl-enabled: true;
     }
 
     // Tablet
-    @include media('tablet') {
+    @include mixins.media('tablet') {
       @for $i from 1 through 12 {
         &.is-#{$i}, &.is-#{$i}-tablet {
           width: math.percentage(math.div($i, 12));
@@ -55,7 +54,7 @@ $screen-xxl-enabled: true;
     }
 
     // Desktop
-    @include media('desktop') {
+    @include mixins.media('desktop') {
       @for $i from 1 through 12 {
         &.is-#{$i}-desktop {
           width: math.percentage(math.div($i, 12));
@@ -69,7 +68,7 @@ $screen-xxl-enabled: true;
     }
 
     // Wide Screen
-    @include media('wide') {
+    @include mixins.media('wide') {
       @for $i from 1 through 12 {
         &.is-#{$i}-widescreen {
           width: math.percentage(math.div($i, 12));
@@ -83,7 +82,7 @@ $screen-xxl-enabled: true;
     }
 
     // Full HD
-    @include media('fullhd') {
+    @include mixins.media('fullhd') {
       @for $i from 1 through 12 {
         &.is-#{$i}-fullhd {
           width: math.percentage(math.div($i, 12));
@@ -114,13 +113,13 @@ $screen-xxl-enabled: true;
       align-items: center;
     }
 
-    @include media('tablet') {
+    @include mixins.media('tablet') {
       &:not(.is-desktop) {
         display: flex;
       }
     }
 
-    @include media('desktop') {
+    @include mixins.media('desktop') {
       &.is-desktop {
         display: flex;
       }
@@ -128,11 +127,11 @@ $screen-xxl-enabled: true;
   }
 
   .shapla-columns {
-    --shapla-column-gap: #{math.div($column-gap, 2)};
-    margin: calc(-1 * var(--shapla-column-gap, #{math.div($column-gap, 2)}));
+    --shapla-column-gap: #{math.div(variables.$column-gap, 2)};
+    margin: calc(-1 * var(--shapla-column-gap, #{math.div(variables.$column-gap, 2)}));
 
     &:not(:last-child) {
-      margin-bottom: calc(1.5rem - var(--shapla-column-gap, #{math.div($column-gap, 2)}));
+      margin-bottom: calc(1.5rem - var(--shapla-column-gap, #{math.div(variables.$column-gap, 2)}));
     }
 
     &.is-gapless {
@@ -140,7 +139,7 @@ $screen-xxl-enabled: true;
     }
 
     .shapla-column {
-      padding: var(--shapla-column-gap, #{math.div($column-gap, 2)});
+      padding: var(--shapla-column-gap, #{math.div(variables.$column-gap, 2)});
     }
   }
 }

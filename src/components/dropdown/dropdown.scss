@@ -1,8 +1,8 @@
-@import "../../colors";
+@use "../../colors";
 
 $dropdown-menu-min-width: 12em !default;
 
-$dropdown-content-background-color: $surface !default;
+$dropdown-content-background-color: colors.$surface !default;
 $dropdown-content-offset: 4px !default;
 $dropdown-content-padding-bottom: 0.5em !default;
 $dropdown-content-padding-top: 0.5em !default;
@@ -10,12 +10,12 @@ $dropdown-content-radius: 4px !default;
 $dropdown-content-shadow: 0 5px 5px -3px rgba(0, 0, 0, .2), 0 8px 10px 1px rgba(0, 0, 0, .14), 0 3px 14px 2px rgba(0, 0, 0, .12) !default;
 $dropdown-content-z: 20 !default;
 
-$dropdown-item-color: $text-primary !default;
-$dropdown-item-hover-color: $text-primary !default;
+$dropdown-item-color: colors.$text-primary !default;
+$dropdown-item-hover-color: colors.$text-primary !default;
 $dropdown-item-hover-background-color: rgba(#000, 0.04) !default;
 
-$dropdown-item-active-color: $on-primary !default;
-$dropdown-item-active-background-color: $primary !default;
+$dropdown-item-active-color: colors.$on-primary !default;
+$dropdown-item-active-background-color: colors.$primary !default;
 
 $dropdown-divider-background-color: rgba(#000, 0.12) !default;
 
@@ -50,7 +50,7 @@ $dropdown-divider-background-color: rgba(#000, 0.12) !default;
 
     &__inner {
       background-color: $dropdown-content-background-color;
-      color: $text-primary;
+      color: colors.$text-primary;
       border-radius: $dropdown-content-radius;
       box-shadow: $dropdown-content-shadow;
       padding-bottom: $dropdown-content-padding-bottom;

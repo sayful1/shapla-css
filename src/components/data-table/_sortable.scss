@@ -1,4 +1,5 @@
-@import "variables";
+@use "variables";
+@use "../../colors";
 
 @mixin data-table-sortable {
   .shapla-data-table {
@@ -6,27 +7,27 @@
       th, td {
         &.is-sortable {
           a {
-            color: $text-primary;
+            color: colors.$text-primary;
             text-decoration: none;
 
             &:hover {
-              color: $text-primary;
+              color: colors.$text-primary;
             }
           }
 
           svg {
             fill: currentColor;
-            height: $data-table-header-sort-icon-size;
+            height: variables.$data-table-header-sort-icon-size;
             margin-right: 5px;
             vertical-align: sub;
-            width: $data-table-header-sort-icon-size;
+            width: variables.$data-table-header-sort-icon-size;
           }
 
           &:hover {
             cursor: pointer;
 
             svg {
-              fill: $data-table-header-sorted-icon-hover-color;
+              fill: variables.$data-table-header-sorted-icon-hover-color;
             }
           }
 

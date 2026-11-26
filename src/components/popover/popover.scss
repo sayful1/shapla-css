@@ -1,5 +1,11 @@
+@use "sass:color";
+@use "sass:string";
 @function subtract($value1, $value2, $return-calc: true) {
-  @return if($return-calc == true, calc(#{$value1} - #{$value2}), $value1 + unquote(" - ") + $value2);
+  @if $return-calc == true {
+    @return calc(#{$value1} - #{$value2});
+  }
+
+  @return $value1 + string.unquote(" - ") + $value2;
 }
 
 $zindex-popover: 1070 !default;
@@ -12,7 +18,7 @@ $popover-border-color: rgba(#000000, .2) !default;
 $popover-border-radius: .3rem !default;
 $popover-inner-border-radius: subtract($popover-border-radius, $popover-border-width) !default;
 $popover-box-shadow: 0 .5rem 1rem rgba(#000, .15) !default;
-$popover-header-bg: mix(black, $popover-bg, 5%) !default;
+$popover-header-bg: color.mix(black, $popover-bg, 5%) !default;
 $popover-header-color: null !default;
 $popover-header-padding-y: .5rem !default;
 $popover-header-padding-x: $spacer !default;
@@ -23,7 +29,7 @@ $popover-arrow-width: 1rem !default;
 $popover-arrow-height: .5rem !default;
 $popover-arrow-color: $popover-bg !default;
 
-$popover-arrow-outer-color: fade-in($popover-border-color, .05) !default;
+$popover-arrow-outer-color: color.adjust($popover-border-color, $alpha: .05) !default;
 
 @mixin popover {
   .shapla-popover {

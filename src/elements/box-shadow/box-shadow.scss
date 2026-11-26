@@ -1,4 +1,4 @@
-@import "../../mixins";
+@use "../../mixins";
 
 @mixin box-shadow {
   .shadow-none,
@@ -11,34 +11,34 @@
   }
 
   .shadow-1, .shadow-xs {
-    @include shadow-1dp()
+    @include mixins.shadow-1dp()
   }
 
   .shadow-2, .shadow-sm {
-    @include shadow-2dp()
+    @include mixins.shadow-2dp()
   }
 
   .shadow-3, .shadow {
-    @include shadow-3dp()
+    @include mixins.shadow-3dp()
   }
 
   .shadow-4 {
-    @include shadow-4dp()
+    @include mixins.shadow-4dp()
   }
 
   .shadow-5, .shadow-6, .shadow-7, .shadow-md {
-    @include shadow-6dp()
+    @include mixins.shadow-6dp()
   }
 
   .shadow-8, .shadow-lg {
-    @include shadow-8dp()
+    @include mixins.shadow-8dp()
   }
 
   .shadow-16, .shadow-xl {
-    @include shadow-16dp()
+    @include mixins.shadow-16dp()
   }
 
   .shadow-24, .shadow-2xl {
-    @include shadow-24dp()
+    @include mixins.shadow-24dp()
   }
 }

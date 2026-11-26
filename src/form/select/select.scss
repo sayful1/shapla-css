@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin select {
   .shapla-select-field {
@@ -28,14 +28,14 @@
 
       &:active,
       &.is-active {
-        background: $background;
-        color: $primary;
+        background: colors.$background;
+        color: colors.$primary;
       }
 
       &:not(:active):not(.is-active).is-hover,
       &:not(:active):not(.is-active):hover {
         background-color: #f5f5f5;
-        color: $text-primary;
+        color: colors.$text-primary;
       }
 
       .icon {
@@ -46,7 +46,7 @@
         width: 24px;
 
         svg {
-          fill: $primary;
+          fill: colors.$primary;
         }
       }
     }

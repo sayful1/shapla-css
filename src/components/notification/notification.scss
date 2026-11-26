@@ -1,10 +1,10 @@
-@import "../../colors";
-@import "../../mixins";
+@use "../../colors";
+@use "../../mixins";
 
 @mixin notification {
   .shapla-notification {
-    background-color: $primary;
-    color: $on-primary;
+    background-color: colors.$primary;
+    color: colors.$on-primary;
     cursor: pointer;
     margin: 0;
     width: 300px;
@@ -18,7 +18,7 @@
     padding: 1.25rem 2.5rem 1.25rem 1.5rem;
     position: relative;
 
-    @include shadow-2dp();
+    @include mixins.shadow-2dp();
 
     &:not(:last-child) {
       margin-bottom: 1rem;
@@ -31,23 +31,23 @@
     }
 
     &.has-success {
-      background-color: $success;
-      color: $on-success;
+      background-color: colors.$success;
+      color: colors.$on-success;
     }
 
     &.has-info {
       background-color: #f5f5f5;
-      color: $text-primary;
+      color: colors.$text-primary;
     }
 
     &.has-warning {
-      background-color: $warning;
-      color: $on-warning;
+      background-color: colors.$warning;
+      color: colors.$on-warning;
     }
 
     &.has-error {
-      background-color: $error;
-      color: $on-error;
+      background-color: colors.$error;
+      color: colors.$on-error;
     }
 
     &__title {

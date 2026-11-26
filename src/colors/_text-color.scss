@@ -1,4 +1,4 @@
-@import "../colors";
+@use "../colors";
 
 @mixin text-colors {
   .color-transparent {
@@ -26,46 +26,46 @@
   }
 
   .color-primary {
-    color: $primary
+    color: colors.$primary
   }
 
   .color-on-primary {
-    color: $on-primary
+    color: colors.$on-primary
   }
 
   .color-secondary {
-    color: $secondary
+    color: colors.$secondary
   }
 
   .color-on-secondary {
-    color: $on-secondary
+    color: colors.$on-secondary
   }
 
   .color-success {
-    color: $success
+    color: colors.$success
   }
 
   .color-on-success {
-    color: $on-success
+    color: colors.$on-success
   }
 
   .color-error {
-    color: $error
+    color: colors.$error
   }
 
   .color-on-error {
-    color: $on-error
+    color: colors.$on-error
   }
 
   .color-text-primary {
-    color: $text-primary !important;
+    color: colors.$text-primary !important;
   }
 
   .color-text-secondary {
-    color: $text-secondary !important;
+    color: colors.$text-secondary !important;
   }
 
   .color-text-tertiary {
-    color: $text-tertiary !important;
+    color: colors.$text-tertiary !important;
   }
 }

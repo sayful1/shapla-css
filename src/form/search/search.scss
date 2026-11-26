@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin search-form {
   .shapla-search-form {
@@ -16,7 +16,7 @@
 
       &:focus {
         border-color: rgba(#000, .38);
-        color: $text-primary;
+        color: colors.$text-primary;
         outline: none;
       }
     }
@@ -37,7 +37,7 @@
       bottom: 3px;
       height: calc(2.2em - 4px);
       width: calc(2.2em - 4px);
-      color: $text-primary;
+      color: colors.$text-primary;
       padding: 0;
 
       &:active,

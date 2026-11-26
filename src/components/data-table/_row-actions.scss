@@ -1,4 +1,5 @@
-@import "variables";
+@use "variables";
+@use "../../colors";
 
 @mixin data-table-row-actions {
   .shapla-data-table {
@@ -8,24 +9,24 @@
         visibility: hidden;
 
         a {
-          color: $primary;
+          color: colors.$primary;
           text-decoration: none;
 
           &:hover {
-            color: $primary-variant;
+            color: colors.$primary-variant;
           }
         }
 
         > span {
           &:not(:last-child) {
-            border-right: 1px solid $data-table-divider-color;
+            border-right: 1px solid variables.$data-table-divider-color;
             margin-right: 5px;
             padding-right: 5px;
           }
 
           &.trash,
           &.delete {
-            color: $error;
+            color: colors.$error;
 
             a {
               color: currentColor;

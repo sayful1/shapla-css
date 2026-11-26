@@ -1,4 +1,4 @@
-@import "../colors";
+@use "../colors";
 
 @mixin bg-colors {
   .bg-transparent {
@@ -10,11 +10,11 @@
   }
 
   .bg-white {
-    background-color: $color--white;
+    background-color: colors.$color--white;
   }
 
   .bg-black {
-    background-color: $color--black
+    background-color: colors.$color--black
   }
 
   .bg-light {
@@ -26,18 +26,18 @@
   }
 
   .bg-primary {
-    background-color: $primary
+    background-color: colors.$primary
   }
 
   .bg-secondary {
-    background-color: $secondary
+    background-color: colors.$secondary
   }
 
   .bg-success {
-    background-color: $success
+    background-color: colors.$success
   }
 
   .bg-error {
-    background-color: $error
+    background-color: colors.$error
   }
 }

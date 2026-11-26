@@ -1,4 +1,4 @@
-@import "variables";
+@use "variables";
 
 @mixin tabs {
   .shapla-tabs {
@@ -20,9 +20,9 @@
 
     &__nav {
       align-items: center;
-      border-bottom-color: $tabs-border-bottom-color;
-      border-bottom-style: $tabs-border-bottom-style;
-      border-bottom-width: $tabs-border-bottom-width;
+      border-bottom-color: variables.$tabs-border-bottom-color;
+      border-bottom-style: variables.$tabs-border-bottom-style;
+      border-bottom-width: variables.$tabs-border-bottom-width;
       display: flex;
       flex-grow: 1;
       flex-shrink: 0;
@@ -61,19 +61,19 @@
       a {
         align-items: center;
         border-bottom-color: transparent;
-        border-bottom-style: $tabs-border-bottom-style;
-        border-bottom-width: $tabs-border-bottom-width;
-        color: $tabs-link-color;
+        border-bottom-style: variables.$tabs-border-bottom-style;
+        border-bottom-width: variables.$tabs-border-bottom-width;
+        color: variables.$tabs-link-color;
         display: flex;
         justify-content: center;
-        margin-bottom: -#{$tabs-border-bottom-width};
-        padding: $tabs-link-padding;
+        margin-bottom: -#{variables.$tabs-border-bottom-width};
+        padding: variables.$tabs-link-padding;
         text-decoration: none;
         vertical-align: top;
 
         &:hover {
-          border-bottom-color: $tabs-link-hover-border-bottom-color;
-          color: $tabs-link-hover-color;
+          border-bottom-color: variables.$tabs-link-hover-border-bottom-color;
+          color: variables.$tabs-link-hover-color;
         }
       }
 
@@ -84,7 +84,7 @@
         &.is-active {
           a {
             border-bottom-color: currentColor;
-            color: $primary-color;
+            color: variables.$primary-color;
           }
         }
       }
@@ -112,20 +112,20 @@
       &.is-boxed {
         a {
           border: 1px solid transparent;
-          border-radius: $tabs-boxed-link-radius $tabs-boxed-link-radius 0 0;
+          border-radius: variables.$tabs-boxed-link-radius variables.$tabs-boxed-link-radius 0 0;
 
           &:hover {
-            background-color: $tabs-boxed-link-hover-background-color;
-            border-bottom-color: $tabs-boxed-link-hover-border-bottom-color;
+            background-color: variables.$tabs-boxed-link-hover-background-color;
+            border-bottom-color: variables.$tabs-boxed-link-hover-border-bottom-color;
           }
         }
 
         li {
           &.is-active {
             a {
-              background-color: $tabs-boxed-link-active-background-color;
-              border-color: $tabs-boxed-link-active-border-color;
-              border-bottom-color: $tabs-boxed-link-active-border-bottom-color !important;
+              background-color: variables.$tabs-boxed-link-active-background-color;
+              border-color: variables.$tabs-boxed-link-active-border-color;
+              border-bottom-color: variables.$tabs-boxed-link-active-border-bottom-color !important;
             }
           }
         }
@@ -140,37 +140,37 @@
 
       &.is-toggle {
         a {
-          border-color: $tabs-toggle-link-border-color;
-          border-style: $tabs-toggle-link-border-style;
-          border-width: $tabs-toggle-link-border-width;
+          border-color: variables.$tabs-toggle-link-border-color;
+          border-style: variables.$tabs-toggle-link-border-style;
+          border-width: variables.$tabs-toggle-link-border-width;
           margin-bottom: 0;
           position: relative;
 
           &:hover {
-            background-color: $tabs-toggle-link-hover-background-color;
-            border-color: $tabs-toggle-link-hover-border-color;
+            background-color: variables.$tabs-toggle-link-hover-background-color;
+            border-color: variables.$tabs-toggle-link-hover-border-color;
             z-index: 2;
           }
         }
 
         li {
           & + li {
-            margin-left: -#{$tabs-toggle-link-border-width};
+            margin-left: -#{variables.$tabs-toggle-link-border-width};
           }
 
           &:first-child a {
-            border-radius: $tabs-toggle-link-radius 0 0 $tabs-toggle-link-radius
+            border-radius: variables.$tabs-toggle-link-radius 0 0 variables.$tabs-toggle-link-radius
           }
 
           &:last-child a {
-            border-radius: 0 $tabs-toggle-link-radius $tabs-toggle-link-radius 0
+            border-radius: 0 variables.$tabs-toggle-link-radius variables.$tabs-toggle-link-radius 0
           }
 
           &.is-active {
             a {
-              background-color: $primary-color;
-              border-color: $primary-color;
-              color: $on-primary-color;
+              background-color: variables.$primary-color;
+              border-color: variables.$primary-color;
+              color: variables.$on-primary-color;
               z-index: 1;
             }
           }
@@ -183,14 +183,14 @@
         &.is-toggle-rounded {
           li {
             &:first-child a {
-              border-bottom-left-radius: $radius-rounded;
-              border-top-left-radius: $radius-rounded;
+              border-bottom-left-radius: variables.$radius-rounded;
+              border-top-left-radius: variables.$radius-rounded;
               padding-left: 1.25em;
             }
 
             &:last-child a {
-              border-bottom-right-radius: $radius-rounded;
-              border-top-right-radius: $radius-rounded;
+              border-bottom-right-radius: variables.$radius-rounded;
+              border-top-right-radius: variables.$radius-rounded;
               padding-right: 1.25em;
             }
           }

@@ -1,5 +1,5 @@
 @use "sass:math";
-@import "../../colors";
+@use "../../colors";
 
 $switch-label-font-size: 16px !default;
 $switch-label-height: 24px !default;
@@ -11,16 +11,16 @@ $switch-thumb-top: math.div(($switch-label-height - $switch-thumb-size), 2) !def
 $switch-ripple-size: $switch-label-height * 2 !default;
 $switch-helper-size: 8px !default;
 
-$switch-color: $primary !default;
-$switch-faded-color: $primary-alpha !default;
-$switch-thumb-color: $primary !default;
-$switch-track-color: $primary-alpha !default;
+$switch-color: colors.$primary !default;
+$switch-faded-color: colors.$primary-alpha !default;
+$switch-thumb-color: colors.$primary !default;
+$switch-track-color: colors.$primary-alpha !default;
 
-$switch-off-thumb-color: $color--white !default;
-$switch-off-track-color: rgba($color--black, 0.26) !default;
+$switch-off-thumb-color: colors.$color--white !default;
+$switch-off-track-color: rgba(colors.$color--black, 0.26) !default;
 
 $switch-disabled-thumb-color: #bdbdbd !default;
-$switch-disabled-track-color: $text-tertiary !default;
+$switch-disabled-track-color: colors.$text-tertiary !default;
 
 @mixin input-switch {
   .shapla-switch {

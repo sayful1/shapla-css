@@ -1,14 +1,14 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin file-uploader-core {
   .shapla-file-uploader {
     width: 100%;
-    background-color: $background;
+    background-color: colors.$background;
     position: relative;
     border: 3px dashed rgba(#000, .12);
 
     &--dragged {
-      border-color: $text-primary;
+      border-color: colors.$text-primary;
     }
 
     &__input {
@@ -24,7 +24,7 @@
     padding: 20px;
 
     &__icon {
-      color: $primary;
+      color: colors.$primary;
       height: 32px;
       width: 32px;
 
@@ -34,7 +34,7 @@
     }
 
     &__drag {
-      color: $text-primary;
+      color: colors.$text-primary;
       font-weight: bold;
       margin-top: .5rem;
     }
@@ -43,17 +43,17 @@
       margin-bottom: 1rem;
       margin-top: 1rem;
       padding: calc(.5em - 1px) 1em;
-      background-color: $primary;
-      color: $on-primary;
+      background-color: colors.$primary;
+      color: colors.$on-primary;
       border-radius: 4px;
     }
 
     &__browse {
-      color: $text-secondary;
+      color: colors.$text-secondary;
     }
 
     &__maxsize {
-      color: $text-tertiary;
+      color: colors.$text-tertiary;
       font-size: 12px;
     }
   }

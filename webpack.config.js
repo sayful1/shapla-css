@@ -80,6 +80,7 @@ module.exports = (env, argv) => {
                         {
                             loader: "sass-loader",
                             options: {
+                                api: "modern-compiler",
                                 sourceMap: isDev,
                             },
                         }

@@ -1,9 +1,9 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin text-field {
   .shapla-text-field {
     box-sizing: border-box;
-    color: $text-secondary;
+    color: colors.$text-secondary;
     font-size: 16px;
     line-height: 1.5;
     position: relative;
@@ -34,11 +34,11 @@
         width: 1.5em;
 
         svg.icon-success {
-          fill: $success;
+          fill: colors.$success;
         }
 
         svg.icon-error {
-          fill: $error;
+          fill: colors.$error;
         }
       }
 
@@ -68,7 +68,7 @@
     font-size: 1em;
     font-weight: 400;
     line-height: 1.5;
-    color: $text-primary;
+    color: colors.$text-primary;
     background-color: #fff;
     background-clip: padding-box;
     border: .0625rem solid rgba(0, 14, 16, 0.12);
@@ -80,18 +80,18 @@
     &:focus {
       color: rgba(0, 14, 16, .68);
       background-color: #fff;
-      border-color: $primary;
+      border-color: colors.$primary;
       outline: 0;
       box-shadow: 0 0 0 transparent, 0 .0625em .1875em rgba(#000e10, .06);
     }
 
     &.is-invalid {
-      border-color: $error;
+      border-color: colors.$error;
       padding-right: 2.5em !important;
     }
 
     &.is-valid {
-      border-color: $success;
+      border-color: colors.$success;
       padding-right: 2.5em !important;
     }
 
@@ -107,7 +107,7 @@
       padding: .5em 1em .5em !important;
 
       &::placeholder {
-        color: $text-secondary;
+        color: colors.$text-secondary;
         opacity: 1;
         transition: opacity 1000ms;
       }
@@ -167,7 +167,7 @@
     text-transform: none;
     transition: all .1s ease-out;
     margin: auto;
-    color: $text-secondary;
+    color: colors.$text-secondary;
     white-space: nowrap;
     pointer-events: none;
     text-overflow: ellipsis;
@@ -200,10 +200,10 @@
     margin-top: .25em;
     font-size: .875em;
     line-height: 1.2;
-    color: $text-tertiary;
+    color: colors.$text-tertiary;
 
     &.is-invalid {
-      color: $error;
+      color: colors.$error;
     }
   }
 }

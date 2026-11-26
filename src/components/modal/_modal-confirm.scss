@@ -1,13 +1,13 @@
-@import "variables";
-@import "../../colors";
-@import "../../mixins";
+@use "variables";
+@use "../../colors";
+@use "../../mixins";
 
 @mixin modal-confirm {
   .shapla-modal-confirm {
-    background-color: $surface;
+    background-color: colors.$surface;
     border-radius: 4px;
-    padding: $modal-card-body-padding;
-    @include shadow-24dp();
+    padding: variables.$modal-card-body-padding;
+    @include mixins.shadow-24dp();
 
     &__content {
       padding: 1rem;
@@ -23,17 +23,17 @@
       border-radius: 50%;
       cursor: default;
       user-select: none;
-      border: .25em solid $primary;
-      color: $primary;
+      border: .25em solid colors.$primary;
+      color: colors.$primary;
 
       &.is-success {
-        border-color: $success;
-        color: $success;
+        border-color: colors.$success;
+        color: colors.$success;
       }
 
       &.is-error {
-        border-color: $error;
-        color: $error;
+        border-color: colors.$error;
+        color: colors.$error;
       }
 
       &-content {

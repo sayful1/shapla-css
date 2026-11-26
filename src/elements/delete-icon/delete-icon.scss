@@ -1,13 +1,13 @@
-@import "../../colors";
-@import "../../mixins";
+@use "../../colors";
+@use "../../mixins";
 
 $delete-icon-dimensions: 20px !default;
 $delete-icon-dimensions-small: 16px !default;
 $delete-icon-dimensions-medium: 24px !default;
 $delete-icon-dimensions-large: 32px !default;
-$delete-icon-background-color: rgba($text-rgb, 0.2) !default;
-$delete-icon-background-color-darker: rgba($text-rgb, 0.3) !default;
-$delete-icon-color: rgba($text-rgb, 0.87) !default;
+$delete-icon-background-color: rgba(colors.$text-rgb, 0.2) !default;
+$delete-icon-background-color-darker: rgba(colors.$text-rgb, 0.3) !default;
+$delete-icon-color: rgba(colors.$text-rgb, 0.87) !default;
 
 @mixin delete-icon {
   .shapla-delete-icon {
@@ -55,7 +55,7 @@ $delete-icon-color: rgba($text-rgb, 0.87) !default;
     }
 
     &:active {
-      @include shadow-3dp()
+      @include mixins.shadow-3dp()
     }
 
     // Sizes
@@ -72,9 +72,9 @@ $delete-icon-color: rgba($text-rgb, 0.87) !default;
     }
 
     &.is-error {
-      --delete-icon-background: #{$error};
-      --delete-icon-background-dark: #{$error-variant};
-      --delete-icon-color: #{$on-error};
+      --delete-icon-background: #{colors.$error};
+      --delete-icon-background-dark: #{colors.$error-variant};
+      --delete-icon-color: #{colors.$on-error};
     }
   }
 }

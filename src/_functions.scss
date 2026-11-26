@@ -1,3 +1,4 @@
+@use "sass:map";
 @use "sass:math";
 @use "sass:color";
 
@@ -17,7 +18,7 @@
 }
 
 @function colorLuminance($color) {
-  $color-rgb: ('red': red($color), 'green': green($color), 'blue': blue($color));
+  $color-rgb: ('red': color.channel($color, "red", $space: rgb), 'green': color.channel($color, "green", $space: rgb), 'blue': color.channel($color, "blue", $space: rgb));
   @each $name, $value in $color-rgb {
     $adjusted: 0;
     $value: math.div($value, 255);
@@ -27,9 +28,9 @@
       $value: math.div(($value + .055), 1.055);
       $value: powerNumber($value, 2);
     }
-    $color-rgb: map-merge($color-rgb, ($name: $value));
+    $color-rgb: map.merge($color-rgb, ($name: $value));
   }
-  @return (map-get($color-rgb, 'red') * .2126) + (map-get($color-rgb, 'green') * .7152) + (map-get($color-rgb, 'blue') * .0722);
+  @return (map.get($color-rgb, 'red') * .2126) + (map.get($color-rgb, 'green') * .7152) + (map.get($color-rgb, 'blue') * .0722);
 }
 
 @function findColorInvert($color) {
@@ -41,5 +42,5 @@
 }
 
 @function to-rgb($value) {
-  @return color.red($value), color.green($value), color.blue($value);
+  @return color.channel($value, "red", $space: rgb), color.channel($value, "green", $space: rgb), color.channel($value, "blue", $space: rgb);
 }

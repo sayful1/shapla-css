@@ -1,9 +1,9 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin data-table-status-list {
   .shapla-status-list {
     display: flex;
-    color: $text-primary;
+    color: colors.$text-primary;
     font-size: 1rem;
     float: left;
     list-style: none;
@@ -21,7 +21,7 @@
 
       &-count {
         background-color: rgba(#000, .1);
-        color: $text-primary;
+        color: colors.$text-primary;
         font-size: 12px;
         min-width: 1.5em;
         height: 1.5em;
@@ -55,17 +55,17 @@
       }
 
       &-label {
-        color: $text-primary;
+        color: colors.$text-primary;
       }
 
       &.is-active {
         .shapla-status-list__item-label {
-          color: $primary;
+          color: colors.$primary;
         }
 
         .shapla-status-list__item-count {
-          background-color: $primary;
-          color: $on-primary;
+          background-color: colors.$primary;
+          color: colors.$on-primary;
 
         }
       }
@@ -75,7 +75,7 @@
   .shapla-status-list--horizontal {
 
     .shapla-status-list__item-link {
-      border-right: 1px solid $text-secondary;
+      border-right: 1px solid colors.$text-secondary;
       padding-right: 0.5em;
       margin-right: 0.5em;
     }

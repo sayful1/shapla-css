@@ -1,9 +1,9 @@
-@import "file-upload-status";
-@import "file-uploader";
-@import "media-modal";
-@import "featured-image";
+@use "file-upload-status";
+@use "file-uploader";
+@use "media-modal";
+@use "featured-image";
 
 @mixin file-uploader {
-  @include file-upload-status;
-  @include file-uploader-core;
+  @include file-upload-status.file-upload-status;
+  @include file-uploader.file-uploader-core;
 }

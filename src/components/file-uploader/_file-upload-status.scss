@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin file-upload-status {
   .shapla-file-uploader-file {
@@ -12,14 +12,14 @@
     padding: 8px;
 
     &__title {
-      color: $text-primary;
+      color: colors.$text-primary;
     }
 
     &__progress {
       display: flex;
       justify-content: flex-start;
       align-items: center;
-      color: $text-secondary;
+      color: colors.$text-secondary;
     }
 
     &__separator {
@@ -36,7 +36,7 @@
 
     &__progress-line {
       border-radius: 3px;
-      background-color: $success-alpha;
+      background-color: colors.$success-alpha;
       height: 100%;
       transition: width 500ms ease;
       position: absolute;
@@ -46,7 +46,7 @@
       &.is-failed {
         transition: none;
         width: 100% !important;
-        background-color: $error-alpha;
+        background-color: colors.$error-alpha;
       }
 
       &.is-finished {

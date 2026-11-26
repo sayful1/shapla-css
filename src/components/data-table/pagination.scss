@@ -1,4 +1,5 @@
-@import "variables";
+@use "variables";
+@use "../../colors";
 
 @mixin data-table-pagination {
   .shapla-pagination {
@@ -46,9 +47,9 @@
       position: relative;
       justify-content: center;
       margin: 0 .25em;
-      border: 1px solid $border-color;
-      background: $background;
-      color: $text-primary;
+      border: 1px solid colors.$border-color;
+      background: colors.$background;
+      color: colors.$text-primary;
       width: 2em;
 
       svg {
@@ -82,9 +83,9 @@
       font-size: 1em;
       text-align: center;
       box-shadow: none;
-      background-color: $background;
-      color: $text-primary;
-      border: 1px solid $border-color;
+      background-color: colors.$background;
+      color: colors.$text-primary;
+      border: 1px solid colors.$border-color;
       outline: none;
       transition: 0.05s border-color ease-in-out;
       padding: 3px 5px;

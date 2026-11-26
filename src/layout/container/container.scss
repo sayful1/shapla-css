@@ -1,5 +1,5 @@
-@import "../../variables";
-@import "../../mixins";
+@use "../../variables";
+@use "../../mixins";
 
 @mixin container {
   .shapla-container,
@@ -21,37 +21,37 @@
     }
   }
 
-  @include media('tablet') {
+  @include mixins.media('tablet') {
     .shapla-container,
     .shapla-container-md {
-      max-width: $container-md;
+      max-width: variables.$container-md;
     }
   }
 
-  @include media('desktop') {
+  @include mixins.media('desktop') {
     .shapla-container,
     .shapla-container-md,
     .shapla-container-lg {
-      max-width: $container-lg;
+      max-width: variables.$container-lg;
     }
   }
 
-  @include media('wide') {
+  @include mixins.media('wide') {
     .shapla-container,
     .shapla-container-md,
     .shapla-container-lg,
     .shapla-container-xl {
-      max-width: $container-xl;
+      max-width: variables.$container-xl;
     }
   }
 
-  @include media('fullhd') {
+  @include mixins.media('fullhd') {
     .shapla-container.is-xxl-enabled,
     .shapla-container-md.is-xxl-enabled,
     .shapla-container-lg.is-xxl-enabled,
     .shapla-container-xl.is-xxl-enabled,
     .shapla-container-xxl {
-      max-width: $container-xxl;
+      max-width: variables.$container-xxl;
     }
   }
 }

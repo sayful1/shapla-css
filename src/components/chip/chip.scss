@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 $chip-bg-color: rgba(#000, 0.06) !default;
 $chip-bg-active-color: rgba(#000, 0.12) !default;
@@ -13,7 +13,7 @@ $chip-height: var(--shapla-chip-height, 32px) !default;
     border-radius: calc(#{$chip-height} / 2);
     background-color: $chip-bg-color;
     display: inline-flex;
-    color: $text-primary;
+    color: colors.$text-primary;
     margin: 2px 0;
     white-space: nowrap;
 

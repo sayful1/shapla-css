@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin media-modal {
   .shapla-media-modal {
@@ -18,7 +18,7 @@
 
       &.is-selected {
         .shapla-media-modal__image {
-          border-color: $primary;
+          border-color: colors.$primary;
           padding: 3px;
           border-width: 3px;
         }

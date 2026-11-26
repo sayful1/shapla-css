@@ -1,5 +1,5 @@
-@import "variables";
-@import "../../mixins";
+@use "variables";
+@use "../../mixins";
 
 @mixin modal-core {
   .shapla-modal,
@@ -18,7 +18,7 @@
     justify-content: center;
     overflow: hidden;
     position: fixed;
-    z-index: var(--modal-z-index, #{$modal-z});
+    z-index: var(--modal-z-index, #{variables.$modal-z});
 
     &.is-active {
       display: flex;
@@ -35,24 +35,24 @@
     .shapla-delete-icon.is-fixed,
     .shapla-modal-close.is-fixed {
       position: fixed;
-      right: var(--modal-close-right, #{$modal-close-right});
-      top: var(--modal-close-top, #{$modal-close-top});
+      right: var(--modal-close-right, #{variables.$modal-close-right});
+      top: var(--modal-close-top, #{variables.$modal-close-top});
     }
 
     &-content {
-      margin: 0 var(--modal-content-margin, #{$modal-content-margin-mobile});
-      max-height: calc(100vh - var(--modal-content-spacing, #{$modal-content-spacing-mobile}));
+      margin: 0 var(--modal-content-margin, #{variables.$modal-content-margin-mobile});
+      max-height: calc(100vh - var(--modal-content-spacing, #{variables.$modal-content-spacing-mobile}));
       overflow: auto;
       position: relative;
-      width: var(--modal-content-width, #{calc(100% - var(--modal-content-margin, #{$modal-content-margin-mobile}) * 2)});
+      width: var(--modal-content-width, #{calc(100% - var(--modal-content-margin, #{variables.$modal-content-margin-mobile}) * 2)});
 
       &.is-small {
-        --modal-content-width: var(--modal-content-width-small, #{$modal-content-width-small});
+        --modal-content-width: var(--modal-content-width-small, #{variables.$modal-content-width-small});
       }
 
       &.is-full {
-        height: calc(100vh - (var(--modal-content-margin, #{$modal-content-margin-mobile}) * 2));
-        width: calc(100vw - (var(--modal-content-margin, #{$modal-content-margin-mobile}) * 2));
+        height: calc(100vh - (var(--modal-content-margin, #{variables.$modal-content-margin-mobile}) * 2));
+        width: calc(100vw - (var(--modal-content-margin, #{variables.$modal-content-margin-mobile}) * 2));
       }
 
       &.is-fullscreen {
@@ -61,18 +61,18 @@
         width: 100vw;
       }
 
-      @include media('tablet') {
+      @include mixins.media('tablet') {
         margin: 0 auto;
-        --modal-content-spacing: #{$modal-content-spacing-tablet};
+        --modal-content-spacing: #{variables.$modal-content-spacing-tablet};
 
         &:not(.is-small):not(.is-full):not(.is-large) {
-          --modal-content-width: var(--modal-content-width-medium, #{$modal-content-width-medium});
+          --modal-content-width: var(--modal-content-width-medium, #{variables.$modal-content-width-medium});
         }
       }
 
-      @include media('desktop') {
+      @include mixins.media('desktop') {
         &.is-large {
-          --modal-content-width: var(--modal-content-width-large, #{$modal-content-width-large});
+          --modal-content-width: var(--modal-content-width-large, #{variables.$modal-content-width-large});
         }
       }
     }

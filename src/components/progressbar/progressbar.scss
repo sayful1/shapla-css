@@ -1,4 +1,4 @@
-@import "../../colors";
+@use "../../colors";
 
 $progress-bar-background-color: hsl(0, 0%, 93%) !default;
 $progress-value-background-color: hsl(0, 0%, 29%) !default;
@@ -48,13 +48,13 @@ $progress-indeterminate-duration: 1.5s !default;
 
       // Themes
       &.is-primary {
-        background-color: $primary;
-        color: $on-primary;
+        background-color: colors.$primary;
+        color: colors.$on-primary;
       }
 
       &.is-secondary {
-        background-color: $secondary;
-        color: $on-secondary;
+        background-color: colors.$secondary;
+        color: colors.$on-secondary;
       }
 
       &.is-striped {
@@ -99,11 +99,11 @@ $progress-indeterminate-duration: 1.5s !default;
       background-image: linear-gradient(to right, $progress-value-background-color 30%, transparent 30%);
 
       &.is-primary {
-        background-image: linear-gradient(to right, $primary 30%, transparent 30%);
+        background-image: linear-gradient(to right, colors.$primary 30%, transparent 30%);
       }
 
       &.is-secondary {
-        background-image: linear-gradient(to right, $secondary 30%, transparent 30%);
+        background-image: linear-gradient(to right, colors.$secondary 30%, transparent 30%);
       }
     }
   }

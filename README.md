@@ -33,14 +33,12 @@ npm install --save shapla-css
 ```scss
 // file style.scss
 @use "shapla-css/src/index.scss" as shapla with (
-  $color--primary: #00d1b2;
-
-$color--secondary: #9c27b0;
-$color--success: #48c774;
-$color--error: #f14668;
-$color--warning: #ffdd57;
-)
-;
+  $color--primary: #00d1b2,
+  $color--secondary: #9c27b0,
+  $color--success: #48c774,
+  $color--error: #f14668,
+  $color--warning: #ffdd57
+);
 
 @include shapla.button;
 @include shapla.checkbox;

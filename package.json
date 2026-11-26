@@ -1,7 +1,7 @@
 {
   "name": "shapla-css",
   "description": "Apply helper classes to almost any element, in order to alter their style.",
-  "version": "2.7.3",
+  "version": "2.8.0",
   "contributors": [
     {
       "name": "Sayful Islam",
@@ -35,7 +35,8 @@
     "dev": "webpack --mode=development --progress --watch",
     "dev-build": "webpack --mode=development",
     "build": "webpack --mode=production",
-    "build:lib": "npm run build"
+    "build:lib": "npm run build",
+    "test": "node --test"
   },
   "devDependencies": {
     "@babel/core": "^7.20.12",
@@ -49,8 +50,8 @@
     "mini-svg-data-uri": "^1.4.4",
     "postcss-loader": "^7.0.2",
     "postcss-preset-env": "^7.8.3",
-    "sass": "^1.57.1",
-    "sass-loader": "^13.2.0",
+    "sass": "^1.108.2",
+    "sass-loader": "^17.1.1",
     "terser-webpack-plugin": "^5.3.6",
     "url-loader": "^4.1.1",
     "webpack": "^5.75.0",

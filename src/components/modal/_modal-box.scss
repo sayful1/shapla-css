@@ -1,11 +1,12 @@
-@import "variables";
-@import "../../mixins";
+@use "variables";
+@use "../../mixins";
+@use "../../colors";
 
 @mixin modal-box {
   .shapla-modal-box {
-    background-color: $surface;
-    padding: $modal-card-body-padding;
-    @include shadow-24dp();
+    background-color: colors.$surface;
+    padding: variables.$modal-card-body-padding;
+    @include mixins.shadow-24dp();
 
     &:not(.is-fullscreen) {
       border-radius: 4px;

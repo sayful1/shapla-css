@@ -1,8 +1,8 @@
-@import "../../colors";
+@use "../../colors";
 
 @mixin toggles {
   .shapla-toggle-panel {
-    background-color: $surface;
+    background-color: colors.$surface;
     border: 1px none rgba(#000, .1);
     border-bottom-style: solid;
     box-shadow: none;
@@ -32,7 +32,7 @@
       cursor: pointer;
       display: flex;
       padding: .75em 1.25em;
-      color: $text-primary;
+      color: colors.$text-primary;
       position: relative;
       line-height: 1.5;
       font-size: 1.25em;
@@ -43,11 +43,11 @@
       }
 
       &.is-color-primary {
-        color: $primary;
+        color: colors.$primary;
       }
 
       &.is-color-secondary {
-        color: $secondary;
+        color: colors.$secondary;
       }
     }
 
@@ -84,7 +84,7 @@
     }
 
     &__title-subtext {
-      color: $text-secondary;
+      color: colors.$text-secondary;
       font-size: .75em;
     }
 

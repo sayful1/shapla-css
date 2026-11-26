@@ -1,5 +1,5 @@
 @use "sass:color";
-@import "functions";
+@use "functions";
 
 $color--white: #ffffff !default;
 $color--gray-100: #F5F5F5 !default;
@@ -18,33 +18,33 @@ $color--yellow: #ffc107 !default;
 $color--red: #dc3545 !default;
 
 $color--primary: $color--blue !default;
-$color--on-primary: findColorInvert($color--primary) !default;
+$color--on-primary: functions.findColorInvert($color--primary) !default;
 $color--primary-variant: color.scale($color--primary, $lightness: -10%) !default; // #0262ef;
 $color--primary-alpha: rgba($color--primary, .25) !default;
 
 $color--secondary: $color--gray-600 !default;
-$color--on-secondary: findColorInvert($color--secondary) !default;
-$color--secondary-variant: darken($color--secondary, 5) !default;
+$color--on-secondary: functions.findColorInvert($color--secondary) !default;
+$color--secondary-variant: color.adjust($color--secondary, $lightness: -5%) !default;
 $color--secondary-alpha: rgba($color--secondary, .25) !default;
 
 $color--success: $color--green !default;
-$color--on-success: findColorInvert($color--success) !default;
-$color--success-variant: darken($color--success, 5) !default;
+$color--on-success: functions.findColorInvert($color--success) !default;
+$color--success-variant: color.adjust($color--success, $lightness: -5%) !default;
 $color--success-alpha: rgba($color--success, .25) !default;
 
 $color--error: $color--red !default;
-$color--on-error: findColorInvert($color--error) !default;
-$color--error-variant: darken($color--error, 5) !default;
+$color--on-error: functions.findColorInvert($color--error) !default;
+$color--error-variant: color.adjust($color--error, $lightness: -5%) !default;
 $color--error-alpha: rgba($color--error, .25) !default;
 
 $color--warning: $color--yellow !default;
-$color--on-warning: findColorInvert($color--warning) !default;
-$color--warning-variant: darken($color--warning, 5) !default;
+$color--on-warning: functions.findColorInvert($color--warning) !default;
+$color--warning-variant: color.adjust($color--warning, $lightness: -5%) !default;
 $color--warning-alpha: rgba($color--warning, .25) !default;
 
 $color--background: $color--white !default;
 $color--surface: $color--white !default;
-$color--on-surface: findColorInvert($color--surface) !default;
+$color--on-surface: functions.findColorInvert($color--surface) !default;
 
 $color--text-primary: rgba($color--black, .87) !default;
 $color--text-secondary: rgba($color--black, .54) !default;
@@ -62,35 +62,35 @@ $color--text-hint-on-dark: rgba($color--white, .5) !default;
 $color--text-disabled-on-dark: rgba($color--white, .5) !default;
 $color--text-icon-on-dark: rgba($color--white, .5) !default;
 
-$black-rgb: var(--shapla-black-rgb, to-rgb($color--black)) !default;
-$white-rgb: var(--shapla-white-rgb, to-rgb($color--white)) !default;
+$black-rgb: var(--shapla-black-rgb, functions.to-rgb($color--black)) !default;
+$white-rgb: var(--shapla-white-rgb, functions.to-rgb($color--white)) !default;
 // Reassign color to change with CSS variable
 $primary: var(--shapla-primary, $color--primary) !default;
-$primary-rgb: var(--shapla-primary-rgb, to-rgb($color--primary)) !default;
+$primary-rgb: var(--shapla-primary-rgb, functions.to-rgb($color--primary)) !default;
 $on-primary: var(--shapla-on-primary, $color--on-primary) !default;
 $primary-variant: var(--shapla-primary-variant, $color--primary-variant) !default;
 $primary-alpha: var(--shapla-primary-alpha, $color--primary-alpha) !default;
 
 $secondary: var(--shapla-secondary, $color--secondary) !default;
-$secondary-rgb: var(--shapla-secondary-rgb, to-rgb($color--secondary)) !default;
+$secondary-rgb: var(--shapla-secondary-rgb, functions.to-rgb($color--secondary)) !default;
 $secondary-variant: var(--shapla-secondary-variant, $color--secondary-variant) !default;
 $on-secondary: var(--shapla-on-secondary, $color--on-secondary) !default;
 $secondary-alpha: var(--shapla-secondary-alpha, $color--secondary-alpha) !default;
 
 $success: var(--shapla-success, $color--success) !default;
-$success-rgb: var(--shapla-success-rgb, to-rgb($color--success)) !default;
+$success-rgb: var(--shapla-success-rgb, functions.to-rgb($color--success)) !default;
 $success-variant: var(--shapla-success-variant, $color--success-variant) !default;
 $on-success: var(--shapla-on-success, $color--on-success) !default;
 $success-alpha: var(--shapla-success-alpha, $color--success-alpha) !default;
 
 $error: var(--shapla-error, $color--error) !default;
-$error-rgb: var(--shapla-error-rgb, to-rgb($color--error)) !default;
+$error-rgb: var(--shapla-error-rgb, functions.to-rgb($color--error)) !default;
 $error-variant: var(--shapla-error-variant, $color--error-variant) !default;
 $on-error: var(--shapla-on-error, $color--on-error) !default;
 $error-alpha: var(--shapla-error-alpha, $color--error-alpha) !default;
 
 $warning: var(--shapla-warning, $color--warning) !default;
-$warning-rgb: var(--shapla-warning-rgb, to-rgb($color--warning)) !default;
+$warning-rgb: var(--shapla-warning-rgb, functions.to-rgb($color--warning)) !default;
 $warning-variant: var(--shapla-warning-variant, $color--warning-variant) !default;
 $on-warning: var(--shapla-on-warning, $color--on-warning) !default;
 $warning-alpha: var(--shapla-warning-alpha, $color--warning-alpha) !default;
